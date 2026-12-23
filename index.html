@@ -330,6 +330,66 @@ select:focus{background:#fff;border-color:#c9ad4e;box-shadow:0 0 0 3px #eadb9a55
  #startTest{min-height:55px}
 }
 
+
+/* PREMIUM COOL WHITE + DEEP TEAL + CORAL ACCENTS */
+:root{--bg:#f4f8fa;--surface:#ffffff;--ink:#172b35;--muted:#637781;--line:#dce7e9;--blue:#087e8b;--blue-dark:#06636e;--shadow:0 18px 48px rgba(22,62,70,.10);--radius:22px}
+html{background:#f4f8fa}
+body{background:radial-gradient(ellipse at 86% 0%,#d8f0ed 0,transparent 35%),radial-gradient(ellipse at 0% 35%,#e5efff 0,transparent 34%),#f4f8fa;color:#172b35}
+.brand{color:#172b35}
+.brand:before{background:#087e8b;color:#fff;box-shadow:0 8px 22px #087e8b38}
+.brand span{color:#087e8b}
+header>.muted{background:#fff;border:1px solid #dce7e9;color:#54717a;box-shadow:none}
+.hero{background:linear-gradient(120deg,#123c4a 0%,#155b65 58%,#147d78 100%);border:1px solid #246b70;box-shadow:0 20px 48px #164b5226}
+.hero:before{color:#ffbd91}
+.hero:after{color:#d5f4ed;opacity:.13}
+.hero h1{color:#fff}
+.hero p{color:#d4e9e8}
+.tabs{gap:10px}
+.tab{background:#fff;border:1px solid #dce7e9;color:#58717a;box-shadow:0 4px 14px #173e4609}
+.tab.active{background:#087e8b;border-color:#087e8b;color:#fff;box-shadow:0 8px 20px #087e8b2b}
+#practice .layout{display:flex;justify-content:center}
+#practice .layout>aside{width:min(100%,920px);padding:clamp(22px,3.5vw,34px);border-radius:25px;background:#fff;border:1px solid #dce7e9;box-shadow:0 18px 48px rgba(22,62,70,.09);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px;row-gap:8px;align-content:start}
+#practice .layout>aside:before{grid-column:1/-1;color:#087e8b}
+#practice .layout>aside:after{border-color:#087e8b18;box-shadow:0 0 0 28px #087e8b08,0 0 0 58px #087e8b05}
+#practice .layout>aside h2{grid-column:1/-1;color:#172b35;font-size:25px;margin:0 0 14px}
+#practice .layout>aside h2:after{background:#ff9c70;margin-top:9px}
+#practice .field{margin:8px 0 12px;padding:15px;border-radius:16px;background:#f2f8f8;border:1px solid #dceaea}
+.field label{color:#42636c;font-size:13px;font-weight:800;margin-bottom:9px}
+select{min-height:52px;padding:12px 13px;border-radius:12px;background:#fff;border:1px solid #cddfe1;color:#203b43;font-weight:750}
+select:focus{background:#fff;border-color:#087e8b;box-shadow:0 0 0 3px #087e8b1c}
+#practice .hint{grid-column:1/-1;color:#637781;margin:5px 0 8px}
+#startTest{grid-column:1/-1;min-height:58px;border-radius:14px;background:#087e8b;color:#fff;border:1px solid #087e8b;box-shadow:0 9px 22px #087e8b27;font-size:16px;font-weight:900}
+#startTest:hover{background:#066a75;transform:translateY(-1px)}
+#startTest:after{color:#ffbd91}
+#progress.panel,#course .panel{background:#fff;border-color:#dce7e9;color:#172b35}
+#progress .stat{background:#f1f8f8;border-color:#dceaea}
+#progress .stat small{color:#637781}
+#progress .stat strong{color:#087e8b}
+.course-welcome{background:linear-gradient(145deg,#e7f4f2,#fff);border-color:#d4e7e4;color:#172b35}
+.course-welcome h1{color:#172b35}
+.course-welcome-tip{background:#dff1ec;color:#176b62}
+.footer{border-color:#dce7e9;color:#809198}
+@media(max-width:680px){
+ header{padding:15px 15px 8px}.brand{font-size:21px}.brand:before{width:35px;height:35px;border-radius:11px}
+ header>.muted{background:#fff;color:#54717a;border-color:#dce7e9}
+ main{padding:7px 14px 30px}
+ .hero{min-height:205px;padding:25px 21px;margin:9px 0 17px;border-radius:21px}
+ .hero:before{font-size:9px;letter-spacing:1.5px}
+ .hero:after{font-size:90px;right:12px;opacity:.09}
+ .hero h1{font-size:clamp(29px,7.5vw,38px);max-width:94%}
+ .hero p{font-size:13px;max-width:96%}
+ .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .tab{padding:12px 6px;font-size:12px}
+ #practice .layout>aside{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:19px 15px;border-radius:20px}
+ #practice .layout>aside h2{font-size:22px;margin-bottom:8px}
+ #practice .field{padding:12px 10px;margin:4px 0 7px}
+ #practice .field:last-of-type{grid-column:1/-1}
+ .field label{font-size:12px;margin-bottom:7px}
+ select{min-height:49px;padding:10px 9px;font-size:14px}
+ #practice .hint{font-size:12px;line-height:1.6}
+ #startTest{min-height:55px}
+}
+
 </style></head><body><header><div class="brand">TM <span>Typing Master</span> ⚡</div><div class="muted">Free Hindi & English Typing Lab</div></header><main><section class="hero"><h1>अपनी Typing Speed को नई उड़ान दो।</h1><p class="muted">Practice daily. Type faster. Improve every day.</p></section><nav class="tabs"><button class="tab active" data-tab="practice">Typing Test</button><button class="tab" data-tab="progress">My Progress</button><button class="tab" data-tab="course">Touch Typing Course</button></nav><section id="practice"><div class="layout"><aside class="panel"><h2>Test Settings</h2><div class="field"><label>भाषा</label><select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option></select></div><div class="field"><label>कठिनाई</label><select id="level"><option value="easy">Easy · आसान</option><option value="medium" selected>Medium · मध्यम</option><option value="hard">Hard · कठिन</option></select></div><div class="field"><label>समय</label><select id="duration"><option value="1">1 मिनट</option><option value="2">2 मिनट</option><option value="5" selected>5 मिनट</option><option value="10">10 मिनट</option><option value="15">15 मिनट</option></select></div><p class="hint">भाषा, कठिनाई और समय चुनें। फिर Start Test दबाएँ।</p><button class="primary" id="startTest">Start Test</button></aside><div class="panel test-panel" style="display:none"><div class="test-topbar"><div class="timer-box"><span>TIME LEFT</span><strong id="clock">05:00</strong></div></div><div class="passage" id="passage"></div><textarea class="typing" id="input" placeholder="" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea><div class="result" id="result"></div></div></div></section><section id="progress" class="panel hidden"><h2>My Progress</h2><div class="stats"><div class="stat"><small>Best WPM</small><strong id="best">0</strong></div><div class="stat"><small>Tests completed</small><strong id="tests">0</strong></div><div class="stat"><small>Average accuracy</small><strong id="avg">—</strong></div><div class="stat"><small>Last result</small><strong id="last">—</strong></div></div><p class="hint">आपकी प्रगति इसी डिवाइस के ब्राउज़र में सेव होती है।</p><button class="secondary" id="clear">प्रगति साफ़ करें</button></section>
 <section id="course" class="hidden">
  <div class="course-shell">
