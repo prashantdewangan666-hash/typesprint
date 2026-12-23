@@ -402,10 +402,47 @@ select:focus{background:#fff;border-color:#087e8b;box-shadow:0 0 0 3px #087e8b1c
   </article>
  </div>
 </section><div class="footer">TM — Typing Master · Your progress stays on this device</div></main><script>
-const P={en:{easy:"Practice makes progress. Start slowly and focus on accuracy. Every day is a new chance to improve your typing skills.",medium:"Consistent practice is the secret behind every meaningful improvement. Keep your eyes on the text, maintain a steady rhythm, and avoid rushing through difficult words. Accuracy creates speed over time.",hard:"In a world where communication moves rapidly, precise typing remains a valuable skill. Developing fluency requires patience, deliberate repetition, and the ability to maintain concentration while handling complex sentences and punctuation."},hi:{easy:"अभ्यास से कौशल बेहतर होता है। धीरे शुरू करें और सही टाइप करने पर ध्यान दें। हर दिन सीखने का नया अवसर है।",medium:"नियमित अभ्यास सफलता की मजबूत नींव है। टाइप करते समय शब्दों पर ध्यान दें, संतुलित गति बनाए रखें और गलतियों को कम करने का प्रयास करें। सही अभ्यास से गति अपने आप बढ़ती है।",hard:"आज के डिजिटल युग में तेज और शुद्ध टाइपिंग एक महत्वपूर्ण कौशल है। निरंतर अभ्यास, धैर्य और एकाग्रता के माध्यम से कोई भी व्यक्ति अपनी कार्यक्षमता में उल्लेखनीय सुधार कर सकता है।"}};
+const P={en:{easy:[
+"Practice makes progress. Start slowly and focus on accuracy. Every day is a new chance to improve your typing skills.",
+"Good habits grow with regular practice. Sit comfortably, keep your fingers relaxed, and look at the screen while typing each word.",
+"Learning a new skill takes time. Stay patient, practise a little every day, and celebrate every small improvement.",
+"Typing becomes easier when your hands move smoothly. Keep a steady rhythm and try to make fewer mistakes each time.",
+"A calm mind helps you work better. Read each sentence carefully, type at a comfortable speed, and keep improving."
+],medium:[
+"Consistent practice is the secret behind every meaningful improvement. Keep your eyes on the text, maintain a steady rhythm, and avoid rushing through difficult words. Accuracy creates speed over time.",
+"Technology has changed the way people learn, work, and communicate. Strong typing skills save time, improve productivity, and help you express your ideas clearly in the digital world.",
+"Building confidence requires patience and regular effort. Set a realistic goal, practise with concentration, review your mistakes, and make small improvements in every session.",
+"A productive routine begins with clear priorities. Organize your tasks, give attention to important details, and take short breaks to maintain focus throughout the day.",
+"Every successful learner develops a method that works. Observe your progress, understand where errors happen, and practise those areas until your performance becomes consistent."
+],hard:[
+"In a world where communication moves rapidly, precise typing remains a valuable skill. Developing fluency requires patience, deliberate repetition, and the ability to maintain concentration while handling complex sentences and punctuation.",
+"Digital transformation has reshaped education, business, and public services. People who communicate accurately and manage information efficiently can adapt more confidently to changing professional requirements.",
+"Effective learning is not simply a matter of repeating an activity; it involves observing performance, identifying weaknesses, and applying thoughtful corrections until a reliable skill is developed.",
+"Modern workplaces demand accuracy, adaptability, and clear communication. A disciplined approach to everyday tasks helps individuals solve problems efficiently while maintaining quality under pressure.",
+"Although speed may appear impressive, dependable performance is built on precision. Consistent practice, careful observation, and a balanced rhythm create the foundation for long-term improvement."
+]},hi:{easy:[
+"अभ्यास से कौशल बेहतर होता है। धीरे शुरू करें और सही टाइप करने पर ध्यान दें। हर दिन सीखने का नया अवसर है।",
+"नियमित अभ्यास से आत्मविश्वास बढ़ता है। आराम से बैठें, उंगलियों को सही जगह रखें और स्क्रीन पर देखकर टाइप करें।",
+"हर नई चीज सीखने में समय लगता है। धैर्य रखें, रोज थोड़ा अभ्यास करें और अपनी छोटी-छोटी सफलताओं का आनंद लें।",
+"अच्छी टाइपिंग के लिए हाथों का संतुलित चलना जरूरी है। जल्दबाजी न करें और हर शब्द को ध्यान से लिखें।",
+"एकाग्र मन से काम आसान हो जाता है। वाक्य ध्यान से पढ़ें, सही गति से टाइप करें और हर दिन बेहतर बनें।"
+],medium:[
+"नियमित अभ्यास सफलता की मजबूत नींव है। टाइप करते समय शब्दों पर ध्यान दें, संतुलित गति बनाए रखें और गलतियों को कम करने का प्रयास करें। सही अभ्यास से गति अपने आप बढ़ती है।",
+"आज तकनीक ने पढ़ाई, काम और संवाद के तरीकों को बदल दिया है। अच्छी टाइपिंग से समय बचता है, काम आसान होता है और विचारों को स्पष्ट रूप से व्यक्त करने में मदद मिलती है।",
+"आत्मविश्वास बढ़ाने के लिए धैर्य और निरंतर प्रयास जरूरी हैं। अपना लक्ष्य तय करें, ध्यान से अभ्यास करें, गलतियों को समझें और हर प्रयास में थोड़ा सुधार करें।",
+"अच्छी दिनचर्या स्पष्ट प्राथमिकताओं से शुरू होती है। अपने काम व्यवस्थित करें, जरूरी बातों पर ध्यान दें और एकाग्रता बनाए रखने के लिए बीच-बीच में छोटा विश्राम लें।",
+"हर विद्यार्थी अपनी सीखने की एक बेहतर विधि विकसित कर सकता है। अपनी प्रगति देखें, गलतियों के कारण समझें और कमजोर हिस्सों का तब तक अभ्यास करें जब तक सुधार न हो जाए।"
+],hard:[
+"आज के डिजिटल युग में तेज और शुद्ध टाइपिंग एक महत्वपूर्ण कौशल है। निरंतर अभ्यास, धैर्य और एकाग्रता के माध्यम से कोई भी व्यक्ति अपनी कार्यक्षमता में उल्लेखनीय सुधार कर सकता है।",
+"डिजिटल परिवर्तन ने शिक्षा, व्यापार और सार्वजनिक सेवाओं के स्वरूप को प्रभावित किया है। जो लोग जानकारी का सही उपयोग करते हैं और स्पष्ट संवाद करते हैं, वे बदलती परिस्थितियों में बेहतर ढंग से आगे बढ़ते हैं।",
+"प्रभावी सीखना केवल किसी कार्य को बार-बार दोहराना नहीं है, बल्कि अपनी गलतियों का निरीक्षण करना, कमजोरियों को पहचानना और सोच-समझकर उनमें सुधार करना भी है।",
+"आधुनिक कार्यस्थलों में सटीकता, अनुकूलन क्षमता और स्पष्ट संवाद की आवश्यकता बढ़ रही है। नियमित अभ्यास और अनुशासित कार्यशैली कठिन परिस्थितियों में भी गुणवत्ता बनाए रखने में सहायता करती है।",
+"तेज गति आकर्षक लग सकती है, लेकिन भरोसेमंद प्रदर्शन की नींव शुद्धता होती है। निरंतर अभ्यास, सावधानीपूर्वक निरीक्षण और संतुलित गति लंबे समय तक बेहतर परिणाम देती है।"
+]}};
+const lastPassageIndex={};
 const $=id=>document.getElementById(id);let src="",active=false,waiting=true,started=0,deadline=0,timer=null,records=JSON.parse(localStorage.getItem("ts-records")||"[]");const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");function esc(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")}
 function render(){let v=$("input").value,h="",good=0,bad=0;for(let i=0;i<src.length;i++){let ch=esc(src[i]),t=v[i];h+=t==null?(i===v.length?'<span class="pending current">'+ch+'</span>':'<span class="pending">'+ch+'</span>'):t===src[i]?'<span class="correct">'+ch+'</span>':'<span class="wrong">'+ch+'</span>'}for(let i=0;i<v.length;i++)v[i]===src[i]?good++:bad++;$("passage").innerHTML=h;const current=$("passage").querySelector(".current");if(current){const box=$("passage"),top=current.offsetTop-box.offsetTop,bottom=top+current.offsetHeight,viewTop=box.scrollTop+18,viewBottom=box.scrollTop+box.clientHeight-18;if(top<viewTop)box.scrollTop=Math.max(0,top-36);else if(bottom>viewBottom)box.scrollTop=bottom-box.clientHeight+36;}if(v.length>=src.length)finish()}
-function begin(){clearInterval(timer);src=P[$("lang").value][$("level").value];$("clock").textContent=fmt(+$("duration").value*60);$("input").value="";$("input").disabled=false;active=false;waiting=true;started=0;deadline=0;$("result").classList.remove("show");$("result").innerHTML="";render();$("input").focus()}
+function begin(){clearInterval(timer);const key=$("lang").value+"-"+$("level").value,bank=P[$("lang").value][$("level").value];let pick=Math.floor(Math.random()*bank.length);if(bank.length>1&&pick===lastPassageIndex[key])pick=(pick+1+Math.floor(Math.random()*(bank.length-1)))%bank.length;lastPassageIndex[key]=pick;src=bank[pick];$("clock").textContent=fmt(+$("duration").value*60);$("input").value="";$("input").disabled=false;active=false;waiting=true;started=0;deadline=0;$("result").classList.remove("show");$("result").innerHTML="";render();$("input").focus()}
 function startClock(){let n=+$("duration").value*60;started=Date.now();deadline=started+n*1000;active=true;waiting=false;timer=setInterval(()=>{let left=Math.max(0,Math.ceil((deadline-Date.now())/1000));$("clock").textContent=fmt(left);if(!left)finish()},250)}
 function finish(){if(!active)return;active=false;clearInterval(timer);$("input").disabled=true;let v=$("input").value,g=0,e=0;for(let i=0;i<v.length;i++)v[i]===src[i]?g++:e++;let m=Math.max((Date.now()-started)/60000,1/60),w=Math.round(g/5/m),a=v.length?Math.round(g/v.length*100):100;records.unshift({w,a,e});records=records.slice(0,40);localStorage.setItem("ts-records",JSON.stringify(records));$("result").innerHTML="<b>टेस्ट पूरा हुआ!</b><br><strong>"+w+" WPM</strong> · Accuracy: <strong>"+a+"%</strong> · सही अक्षर: <strong>"+g+"</strong> · गलतियाँ: <strong>"+e+"</strong>";$("result").classList.add("show");progress()}
 function progress(){$("best").textContent=Math.max(0,...records.map(x=>x.w));$("tests").textContent=records.length;$("avg").textContent=records.length?Math.round(records.reduce((s,x)=>s+x.a,0)/records.length)+"%":"—";$("last").textContent=records.length?records[0].w+" WPM":"—"}
