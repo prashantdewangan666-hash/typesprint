@@ -206,6 +206,66 @@ button:focus-visible,.tab:focus-visible,select:focus-visible{outline:3px solid #
  .footer{font-size:11px;margin-top:25px}
 }
 @media(min-width:761px){#practice .layout>aside{position:relative;top:auto}}
+
+/* TM FRONT PAGE REDESIGN — bold graphite + electric-lime */
+:root{--bg:#080d18;--surface:#111a2b;--surface-soft:#172338;--ink:#f4f7ff;--muted:#9aa9c3;--line:#26344b;--blue:#b7f34b;--blue-dark:#9bd52d;--orange:#ff9b54;--shadow:0 24px 70px rgba(0,0,0,.28);--radius:24px}
+html{background:#080d18}
+body{background:radial-gradient(ellipse at 82% 0%,rgba(80,116,43,.20),transparent 32%),radial-gradient(ellipse at 5% 30%,rgba(42,76,139,.22),transparent 35%),#080d18;color:#f4f7ff;min-height:100vh}
+header{max-width:1220px;padding:24px 28px 16px}
+.brand{font-size:27px;color:#f8fafc;letter-spacing:-1.2px;gap:10px}
+.brand:before{content:"TM";display:grid;place-items:center;width:43px;height:43px;border-radius:14px;background:#b7f34b;color:#101827;font-size:17px;font-weight:1000;box-shadow:0 8px 25px #b7f34b35}
+.brand span{color:#b7f34b}
+header>.muted{background:#141f31;border:1px solid #2b3b55;color:#b9c7dc;box-shadow:none}
+main{max-width:1220px;padding:12px 28px 54px}
+.hero{min-height:270px;margin:14px 0 26px;padding:clamp(30px,5vw,58px);border:1px solid #34445d;border-radius:30px;background:linear-gradient(115deg,#17243a 0%,#1b2e48 56%,#263b35 100%);box-shadow:0 26px 70px #0005;display:flex;flex-direction:column;justify-content:center}
+.hero:before{content:"THE SMART WAY TO TYPE FASTER";color:#b7f34b;font-size:11px;letter-spacing:2.4px;font-weight:950;margin-bottom:17px}
+.hero:after{content:"⌨";right:5%;top:50%;transform:translateY(-50%);font-size:clamp(120px,19vw,220px);color:#b7f34b;opacity:.12}
+.hero h1{font-size:clamp(32px,5vw,57px);line-height:1.12;max-width:720px;letter-spacing:-1.8px;color:#fff;margin-bottom:14px}
+.hero p{font-size:clamp(14px,1.5vw,17px);color:#b8c6d9;max-width:600px;line-height:1.8}
+.tabs{gap:10px;margin:0 0 22px}
+.tab{background:#111a2b;border:1px solid #283750;color:#aebbd0;border-radius:13px;padding:13px 20px;box-shadow:none}
+.tab.active{background:#b7f34b;color:#101827;border-color:#b7f34b;box-shadow:0 9px 25px #b7f34b24}
+#practice .layout{display:flex;justify-content:center}
+#practice .layout>aside{width:min(100%,790px);padding:clamp(23px,4vw,42px);border-radius:28px;background:linear-gradient(145deg,#172338,#101827);border:1px solid #2b3a52;box-shadow:0 25px 70px #0004;position:relative;overflow:hidden}
+#practice .layout>aside:before{content:"01  /  TEST SETUP";display:block;color:#b7f34b;font-size:10px;font-weight:950;letter-spacing:2px;margin-bottom:13px}
+#practice .layout>aside:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #b7f34b18;border-radius:50%;right:-105px;top:-110px;box-shadow:0 0 0 28px #b7f34b08,0 0 0 58px #b7f34b05;pointer-events:none}
+#practice .layout>aside h2{font-size:clamp(22px,3vw,28px);color:#f7f9ff;margin:0 0 24px;letter-spacing:-.7px}
+#practice .layout>aside h2:after{width:55px;height:4px;background:#b7f34b;margin-top:13px}
+.field{margin:20px 0}
+.field label{font-size:13px;color:#b9c7dc;margin-bottom:9px}
+select{min-height:56px;padding:14px 16px;border-radius:14px;background:#0c1422;color:#f4f7ff;border:1px solid #34445e;font-weight:650}
+select:focus{background:#0c1422;border-color:#b7f34b;box-shadow:0 0 0 4px #b7f34b1c}
+.hint{color:#92a2bc;font-size:13px;margin:18px 0}
+#startTest{min-height:62px;border-radius:16px;background:#b7f34b;color:#101827;box-shadow:0 14px 30px #b7f34b22;font-size:17px;font-weight:900;letter-spacing:.2px}
+#startTest:after{content:"  ↗";font-size:20px;margin-left:5px}
+#startTest:hover{background:#c9ff68;transform:translateY(-2px);box-shadow:0 18px 35px #b7f34b30}
+#progress.panel,#course .panel{background:#111a2b;border-color:#293850;color:#f4f7ff}
+#progress .stat{background:#172338;border-color:#2a3a54}
+#progress .stat small{color:#9eacc3}
+#progress .stat strong{color:#c5f77b}
+.course-welcome{background:linear-gradient(145deg,#172338,#101827);border-color:#2b3a52;color:#f4f7ff}
+.course-welcome h1{color:#fff}
+.course-welcome-tip{background:#24351c;color:#d0ff8a}
+.footer{border-color:#243147;color:#74839c}
+@media(max-width:760px){
+ header{padding:16px 16px 9px}
+ .brand{font-size:21px}.brand:before{width:36px;height:36px;border-radius:11px;font-size:14px}
+ header>.muted{font-size:10px;background:#141f31;color:#b9c7dc;border-color:#2b3b55}
+ main{padding:8px 14px 32px}
+ .hero{min-height:235px;padding:28px 23px;margin:10px 0 18px;border-radius:23px}
+ .hero:before{font-size:9px;letter-spacing:1.7px;margin-bottom:15px}
+ .hero:after{right:10px;top:18px;transform:none;font-size:92px;opacity:.09}
+ .hero h1{max-width:90%;font-size:clamp(31px,8vw,40px)}
+ .hero p{max-width:94%;font-size:14px}
+ .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .tab{padding:12px 7px;font-size:12px}
+ #practice .layout>aside{padding:24px 19px;border-radius:22px}
+ #practice .layout>aside h2{font-size:23px}
+ .field{margin:17px 0}
+ select{min-height:54px}
+ #startTest{min-height:59px}
+}
+
 </style></head><body><header><div class="brand">TM <span>Typing Master</span> ⚡</div><div class="muted">Free Hindi & English Typing Lab</div></header><main><section class="hero"><h1>अपनी Typing Speed को नई उड़ान दो।</h1><p class="muted">Practice daily. Type faster. Improve every day.</p></section><nav class="tabs"><button class="tab active" data-tab="practice">Typing Test</button><button class="tab" data-tab="progress">My Progress</button><button class="tab" data-tab="course">Touch Typing Course</button></nav><section id="practice"><div class="layout"><aside class="panel"><h2>Test Settings</h2><div class="field"><label>भाषा</label><select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option></select></div><div class="field"><label>कठिनाई</label><select id="level"><option value="easy">Easy · आसान</option><option value="medium" selected>Medium · मध्यम</option><option value="hard">Hard · कठिन</option></select></div><div class="field"><label>समय</label><select id="duration"><option value="1">1 मिनट</option><option value="2">2 मिनट</option><option value="5" selected>5 मिनट</option><option value="10">10 मिनट</option><option value="15">15 मिनट</option></select></div><p class="hint">भाषा, कठिनाई और समय चुनें। फिर Start Test दबाएँ।</p><button class="primary" id="startTest">Start Test</button></aside><div class="panel test-panel" style="display:none"><div class="test-topbar"><div class="timer-box"><span>TIME LEFT</span><strong id="clock">05:00</strong></div></div><div class="passage" id="passage"></div><textarea class="typing" id="input" placeholder="" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea><div class="result" id="result"></div></div></div></section><section id="progress" class="panel hidden"><h2>My Progress</h2><div class="stats"><div class="stat"><small>Best WPM</small><strong id="best">0</strong></div><div class="stat"><small>Tests completed</small><strong id="tests">0</strong></div><div class="stat"><small>Average accuracy</small><strong id="avg">—</strong></div><div class="stat"><small>Last result</small><strong id="last">—</strong></div></div><p class="hint">आपकी प्रगति इसी डिवाइस के ब्राउज़र में सेव होती है।</p><button class="secondary" id="clear">प्रगति साफ़ करें</button></section>
 <section id="course" class="hidden">
  <div class="course-shell">
